@@ -6,47 +6,43 @@
 {\fontsize{25}{29}\selectfont\bfseries Jingyu Wu}
 
 \href{mailto:andyng@mail.ustc.edu.cn}{andyng@mail.ustc.edu.cn}\quad
-\href{https://github.com/spaceboy202105}{GitHub}\quad
-\href{https://orcid.org/0009-0004-7685-2901}{ORCID: 0009-0004-7685-2901}
+ORCID\enspace\url{https://orcid.org/0009-0004-7685-2901}\\
+GitHub\enspace\url{https://github.com/spaceboy202105}\\
+Homepage\enspace\url{https://spaceboy202105.github.io/andyng2002.github.io/en/}
 
 \section{Education}
 \textbf{University of Science and Technology of China}\hfill Sep 2024 - Jun 2027 (expected)
 
 Master's study, Intelligent Science and Technology; School of Artificial Intelligence and Data Science
 
-Advisor: \href{http://staff.ustc.edu.cn/~lgliu/}{Ligang Liu}
+Advisor: Ligang Liu\enspace\url{http://staff.ustc.edu.cn/~lgliu/}
 
 \textbf{Hefei University of Technology}\hfill Sep 2020 - Jun 2024
 
 Undergraduate study, Information Security; School of Computer Science and Information Engineering
 
-Advisor: \href{https://faculty.hfut.edu.cn/limeng/zh_CN/}{Meng Li (cybersecurity)}
+Advisor: Meng Li (cybersecurity)\enspace\url{https://faculty.hfut.edu.cn/limeng/zh_CN/}
 
 \section{Internships}
 \textbf{ZWSOFT, Shanghai}\hfill Oct 2026 - Present
 
 AI Researcher
 
-Research projects include CAD foundation model training, a design intent-based modeling DSL (domain-specific language), and an AI agent for CAD boss design.
+\begin{itemize}
+\item \textbf{Boss Design Agent}\enspace I primarily prototyped and built the core agentic workflow.
+\item \textbf{IBM-CAD (An Intent-Based Modeling, Agent-Friendly Domain-Specific Language for CAD)}\enspace As project lead and principal builder, I designed and implemented the modeling language.
+\item \textbf{CAD Foundation Model}\enspace Our team is developing the industry's first code-agent-based CAD foundation model, integrating code generation and long-horizon planning for feature recognition, machining feature analysis, part modeling, and intelligent assembly. I built the core data flywheel to distill execution trajectories from advanced foundation models, decomposing them into supervised fine-tuning (SFT) corpora for atomic CAD tasks and agentic reinforcement learning (agentic RL) corpora for long-horizon tasks.
+\end{itemize}
 
 \section{Research interests}
-Agentic engineering; 3D generation; autoregressive modeling; computer graphics; AI-generated content (AIGC)
+Intelligent CAD; agentic engineering; 3D generation; autoregressive modeling; computer graphics;\\
+AI-generated content (AIGC)
 
 \section{Research and projects}
-\entry{Towards Valid B-Rep Generation: Training-Free Wireframe Anomaly Detection and Repair}{First author; submitted to CVM, decision pending}{Dec 2025 - May 2026}
-Authors: \textbf{Jingyu Wu}, Youcheng Cai, Tengyu Luo, Ligang Liu
-
-Preprint: \href{https://arxiv.org/abs/2608.04955}{arXiv:2608.04955}
-\begin{itemize}
-\item Proposed training-free WDR, combining GTAD anomaly detection and EGGTR energy-guided repair at the wireframe stage. Detects and routes self-intersections, collapsed edges and disconnected vertices for local regeneration; supports autoregressive and diffusion B-Rep generators without retraining the base model.
-\item Integrated WDR into DTGBrepGen, Stitch-A-Shape and BrepForge. On 3,000 paired samples, improved DTGBrepGen validity from 79.5\% to 95.6\% on DeepCAD and from 68.1\% to 83.9\% on ABC, largely preserving generation diversity and distribution quality.
-\end{itemize}
-\textbf{Stack:} Python, PyTorch, Diffuser, PythonOCCT
-
 \entry{TrussOrbit: Edge-Orbit Sequence Modeling for Truss Metamaterial Inverse Design}{Co-first author; under review at CVPR 2027}{Jul 2026 - Sep 2026}
 Authors: \textbf{Jingyu Wu}, Qibiao Li, Tengyu Luo, Youcheng Cai, Ligang Liu
 
-\href{https://spaceboy202105.github.io/andyng2002.github.io/trussorbit/}{Project page}
+Project page\enspace\url{https://spaceboy202105.github.io/andyng2002.github.io/trussorbit/}
 \begin{itemize}
 \item Proposed EOTR to jointly encode node geometry and connectivity through edge-orbit sequences. Compact sequences and symmetry expansion reconstruct full trusses for target-stiffness-driven autoregressive inverse design.
 \item Proposed set-level reinforcement learning with SMCO: finite-element feedback and empty-slot counterfactual evaluation assign sequence-level marginal credit, combined with GSPO to jointly optimize stiffness matching and physical validity.
@@ -56,6 +52,16 @@ Authors: \textbf{Jingyu Wu}, Qibiao Li, Tengyu Luo, Youcheng Cai, Ligang Liu
 
 \newpage
 \section{Research and projects (continued)}
+\entry{Towards Valid B-Rep Generation: Training-Free Wireframe Anomaly Detection and Repair}{First author; submitted to CVM, decision pending}{Dec 2025 - May 2026}
+Authors: \textbf{Jingyu Wu}, Youcheng Cai, Tengyu Luo, Ligang Liu
+
+Preprint: \url{https://arxiv.org/abs/2608.04955}
+\begin{itemize}
+\item Proposed training-free WDR, combining GTAD anomaly detection and EGGTR energy-guided repair at the wireframe stage. Detects and routes self-intersections, collapsed edges and disconnected vertices for local regeneration; supports autoregressive and diffusion B-Rep generators without retraining the base model.
+\item Integrated WDR into DTGBrepGen, Stitch-A-Shape and BrepForge. On 3,000 paired samples, improved DTGBrepGen validity from 79.5\% to 95.6\% on DeepCAD and from 68.1\% to 83.9\% on ABC, largely preserving generation diversity and distribution quality.
+\end{itemize}
+\textbf{Stack:} Python, PyTorch, Diffuser, PythonOCCT
+
 \entry{Automated research system based on coding agents}{Project lead and core contributor}{Sep 2026 - Present}
 \begin{itemize}
 \item Built the framework and led Idea Proposal and automated experiments. Implemented customizable research ideation with the Codex SDK, integrating within- and cross-domain literature, prior experiments and researcher input for iterative human-agent collaboration.
@@ -66,12 +72,15 @@ Authors: \textbf{Jingyu Wu}, Qibiao Li, Tengyu Luo, Youcheng Cai, Ligang Liu
 
 \entry{Autoregressive wireframe generation}{Project lead}{}
 \begin{itemize}
-\item Led the team in the CSIAM GDC 2026 CAD Wireframe Neural Compression Challenge: EdgeGPT ranked 1st in the preliminary round; CurveGPT ranked 2nd in the final. \href{https://mathmagic-official.github.io/AICAD/}{Competition website}
+\item Led the team in the CSIAM GDC 2026 CAD Wireframe Neural Compression Challenge: EdgeGPT ranked 1st in the preliminary round; CurveGPT ranked 2nd in the final.\\
+Competition website\enspace\url{https://mathmagic-official.github.io/AICAD/}
 \item Evolved EdgeGPT into CurveGPT with GPT-style autoregressive decoding and a constrained, typed-edge grammar for LINE, ARC and COMPLEX curves. Designed HQVAE to compress complex curves into discrete RQ tokens and constrained generation with an inference state machine to reduce format failures in long sequences.
 \item Cleaned about 450,000 records from the official and ABC datasets; built three-stage training and a complete evaluation pipeline.
 \end{itemize}
 \textbf{Stack:} Python, PyTorch, Transformers
 
+\newpage
+\section{Research and projects (continued)}
 \entry{Design and implementation of a tiled software rasterization pipeline}{Undergraduate thesis}{Dec 2023 - May 2024}
 \begin{itemize}
 \item Independently implemented a programmable CUDA software rasterizer with Triangle Setup, Bin Raster, Coarse Raster and Fine Raster stages, primitive-order preservation and an interactive rendering system.
@@ -80,8 +89,6 @@ Authors: \textbf{Jingyu Wu}, Qibiao Li, Tengyu Luo, Youcheng Cai, Ligang Liu
 \end{itemize}
 \textbf{Stack:} C++, OpenGL, CUDA
 
-\newpage
-\section{Research and projects (continued)}
 \entry{Privacy-preserving navigation with unordered waypoints on encrypted urban maps}{Fourth author of the resulting paper; competition project lead}{Dec 2022 - Jun 2023}
 \begin{itemize}
 \item Contributed to Semi-Constrained Navigation, with results published in IEEE TDSC (CCF-A): navigation through $k$ unordered waypoints on encrypted urban maps, balancing accuracy, privacy and query efficiency.
