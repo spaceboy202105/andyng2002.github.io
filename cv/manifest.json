@@ -1,13 +1,13 @@
 {
   "version": 1,
   "sources": {
-    "en.tex": "5ba41641a62b47eff721eaac3b4f1cd53125ad039e7ffcaa04ae1b86714a5fd5",
+    "en.tex": "1960d83d38b568c4d67314dcdb58ad5513a77d0e2a8eea863cfc87a306d9711a",
     "portrait.jpg": "dc70694f634d99405baf434bb57f0a0698f6c74cd60bbc5f302ecee2db397c3a",
     "style.tex": "a9b993a2ffc698124eab95b09e36e67905eeb0e8bdf2e435fe9966f6a61ab0a8",
-    "zh.tex": "c75c226a49805290e054b3ce00aea84efb4f4bfb98af51a2f55ed58c6bf0e512"
+    "zh.tex": "0f694a305a40bec7612504d0e8c3cbeb92e392721c199c3c990b18249e7c1df6"
   },
   "pdfs": {
-    "zh": "3d6d48f7a85856dc844ddaadf653cdb02a1e40fc415ae13b2255298a660e4843",
-    "en": "9075687a177a0340c594aef836afc5682430d1190d8bccb2d1956670d8fbf99c"
+    "zh": "9a766977d5972f5e8226e21026d8fdb92be5e38368db6bde551f03cc2e74e0b9",
+    "en": "e07c7b0197391e8fbcb7cca4a559dc6c5fc1c773f59804da3c1e274c8113ea1c"
   }
 }
